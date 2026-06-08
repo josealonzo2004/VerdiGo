@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "631624269234",
+    "project_id": "verdigo-422f6",
+    "storage_bucket": "verdigo-422f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631624269234:android:d4df5c9550e0d03916b8ab",
+        "android_client_info": {
+          "package_name": "com.example.verdigo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk6p5GstWWrQaenZYhi-3CZ93atAWwiQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
